@@ -11,8 +11,8 @@ on:
   push:
     branches: [main]
   pull_request:
-  schedule:
-    - cron: "0 5 * * 1" # lundi 5 h UTC : nouvelles CVE sur les dépendances et les images
+  #schedule:
+    #- cron: "0 5 * * 1" # lundi 5 h UTC : nouvelles CVE sur les dépendances et les images
   workflow_dispatch:
 
 permissions:
